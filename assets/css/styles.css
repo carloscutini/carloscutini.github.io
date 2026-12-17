@@ -307,6 +307,13 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid var(--gold); color: var(--gold);
 }
 .card figcaption .estado-vendido { border-color: var(--white); color: var(--white); background: rgba(30, 18, 10, .45); }
+.card:has(.estado-vendido) img { filter: grayscale(.72) brightness(.94); }
+.card:has(.estado-vendido):hover img { transform: none; }
+.card:has(.estado-vendido)::after {
+  background:
+    linear-gradient(to top, rgba(30, 18, 10, .66), rgba(30, 18, 10, 0) 48%),
+    rgba(239, 228, 212, .46);
+}
 .card:has(.add) figcaption { right: 150px; }
 .nav { align-items: center; }
 .card .add {
